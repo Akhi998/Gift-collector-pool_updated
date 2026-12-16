@@ -51,3 +51,5 @@
 | 12/14/2026 | <img src="archive/images/2026-12-14/4fa7fb60.png" width="90" style="vertical-align:middle; margin-right:6px;" />Daily Reward - 12/13 x1  ·  <img src="archive/images/2026-12-14/d7b58a94.png" width="90" style="vertical-align:middle; margin-right:6px;" />Cheer Fest - 12/14 x1  ·  <img src="archive/images/2026-12-14/a2781179.png" width="90" style="vertical-align:middle; margin-right:6px;" />Power Break Cue Piece x1 |
 
 | 12/15/2026 | <img src="archive/images/2026-12-15/77747217.png" width="90" style="vertical-align:middle; margin-right:6px;" />Daily Reward - 12/15 x1  ·  <img src="archive/images/2026-12-15/d7b58a94.png" width="90" style="vertical-align:middle; margin-right:6px;" />Cheer Fest - 12/15 x1  ·  <img src="archive/images/2026-12-15/cad66ade.png" width="90" style="vertical-align:middle; margin-right:6px;" />Legacy Strike Cue Piece x1 |
+
+| 12/16/2026 | <img src="archive/images/2026-12-16/77747217.png" width="90" style="vertical-align:middle; margin-right:6px;" />Daily Reward - 12/15 x1  ·  <img src="archive/images/2026-12-16/d7b58a94.png" width="90" style="vertical-align:middle; margin-right:6px;" />Cheer Fest - 12/16 x1 |
