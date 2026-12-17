@@ -55,3 +55,5 @@
 | 12/16/2026 | <img src="archive/images/2026-12-16/77747217.png" width="90" style="vertical-align:middle; margin-right:6px;" />Daily Reward - 12/15 x1  ·  <img src="archive/images/2026-12-16/d7b58a94.png" width="90" style="vertical-align:middle; margin-right:6px;" />Cheer Fest - 12/16 x1 |
 
 | 12/16/2026 | <img src="archive/images/2026-12-16/5fadbc16.png" width="90" style="vertical-align:middle; margin-right:6px;" />Card Box - 12/16 x1  ·  <img src="archive/images/2026-12-16/4fa7fb60.png" width="90" style="vertical-align:middle; margin-right:6px;" />Daily Reward - 12/16 x1  ·  <img src="archive/images/2026-12-16/eee6d28d.png" width="90" style="vertical-align:middle; margin-right:6px;" />Trickster Cue Piece x1 |
+
+| 12/17/2026 | <img src="archive/images/2026-12-17/5fadbc16.png" width="90" style="vertical-align:middle; margin-right:6px;" />Card Box - 12/17 x1  ·  <img src="archive/images/2026-12-17/7f5e61ad.png" width="90" style="vertical-align:middle; margin-right:6px;" />Daily Reward - 12/17 1  ·  <img src="archive/images/2026-12-17/0e1f2491.png" width="90" style="vertical-align:middle; margin-right:6px;" />Opti Shot Cue Piece x1 |
